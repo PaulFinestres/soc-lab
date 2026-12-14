@@ -1,0 +1,2 @@
+# Custom signature for detecting TCP packets with no flags set.
+alert tcp $EXTERNAL_NET any -> 10.0.50.10 any (msg:"LAB TCP NULL scan detected"; flags:0; flow:stateless; sid:100005; rev:1;)

@@ -1,7 +1,5 @@
 # Roadmap
 
-Current scope: the network foundation and centralised security monitoring.
-
 ## Lab 5.1 – Network Architecture & Infrastructure
 
 **Status:** Completed
@@ -22,6 +20,12 @@ Deploy Wazuh to collect and analyse security events from selected lab systems, i
 
 ## Lab 5.4 – Attack Simulation & Detection Validation
 
+**Status:** Completed
+
+Simulate controlled attacks using Kali Linux, validate network-based and endpoint-based detection through Suricata and Wazuh, identify detection gaps, and evaluate alert thresholding, event correlation and automated response.
+
+## Lab 5.5 – Network Forensics with Wireshark
+
 **Status:** Planned
 
-Use Kali Linux to generate controlled test traffic and attack scenarios, then evaluate how Suricata detects the activity and how the resulting events are forwarded to and investigated in Wazuh. The objective is to validate the detection pipeline as a whole and identify gaps in visibility or detection coverage.
+Capture and analyse network traffic using Wireshark, investigate suspicious communications, reconstruct a simulated security incident, and correlate packet-level findings with Suricata alerts and Wazuh events.

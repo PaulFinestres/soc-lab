@@ -26,7 +26,7 @@ The project is organised into independent labs, each covering a specific aspect 
 | [5.1 – Network Architecture & Infrastructure](labs/5.1-network-architecture/README.md) | Virtual infrastructure, VLANs, routing and basic service validation | Completed |
 | [5.2 – Suricata IDS/IPS on OPNsense](labs/5.2-suricata-ids-ips/README.md) | Network intrusion detection, prevention and alert validation | Completed |
 | [5.3 – Wazuh SIEM](labs/5.3-wazuh-siem/README.md) | Centralised security event collection, analysis and visualisation | Completed |
-| 5.4 – Attack Simulation & Detection Validation | Controlled attack scenarios and end-to-end detection verification | Planned |
+| [5.4 – Attack Simulation & Detection Validation](labs/5.4-attack-simulation-detection/README.md) | Controlled attack scenarios and end-to-end detection verification | Completed |
 
 See [ROADMAP.md](ROADMAP.md) for the current scope.
 
@@ -43,20 +43,23 @@ See [ROADMAP.md](ROADMAP.md) for the current scope.
     │   ├── README.md
     │   ├── architecture.png
     │   ├── configs/
-    │   │   ├── netplan/
-    │   │   └── ssh/
     │   └── evidence/
     │
     ├── 5.2-suricata-ids-ips/
     │   ├── README.md
     │   ├── rules/
-    │   │   └── custom.rules
     │   └── evidence/
     │
-    └── 5.3-wazuh-siem/
+    ├── 5.3-wazuh-siem/
+    │   ├── README.md
+    │   ├── configs/
+    │   └── evidence/
+    │
+    └── 5.4-attack-simulation-detection/
         ├── README.md
         ├── configs/
-        │   └── local_rules.xml
+        ├── rules/
+        ├── scripts/
         └── evidence/
 ```
 

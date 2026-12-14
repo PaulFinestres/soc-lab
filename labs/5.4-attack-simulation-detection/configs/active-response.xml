@@ -1,0 +1,19 @@
+<!-- Configuration excerpt: merge into the existing manager ossec.conf.
+     Reuse the built-in firewall-drop command if already declared.
+     Verify the trusted administration IP allowlist before enabling. -->
+<ossec_config>
+    <command>
+        <name>firewall-drop</name>
+        <executable>firewall-drop</executable>
+        <timeout_allowed>yes</timeout_allowed>
+    </command>
+
+    <!-- SSH authentication automated response -->
+    <active-response>
+        <disabled>no</disabled>
+        <command>firewall-drop</command>
+        <location>local</location>
+        <rules_id>5720</rules_id>
+        <timeout>60</timeout>
+    </active-response>
+</ossec_config>
